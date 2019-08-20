@@ -1,1 +1,1 @@
-Welcome to the Donation Manager Wiki!
+* [Documentation](https://github.com/mombachm/donation-manager-dev3/wiki/Documentation)
